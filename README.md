@@ -7,11 +7,9 @@
 Сейчас ищу **практику** в компании, где можно решать реальные задачи рядом с опытными разработчиками и набираться больше опыта.
 
 ## Что умею
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=csharp&logoColor=white)
+![UnityC#](https://img.shields.io/badge/Unity-C%23-512BD4?logo=unity&logoColor=white&labelColor=000000)
 ![Python](https://img.shields.io/badge/Python-B8860B?logo=python&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-478CBF?logo=godotengine&logoColor=white)
+![GodotGDScript](https://img.shields.io/badge/Godot-GDScript-478CBF?logo=godotengine&logoColor=white&labelColor=478CBF)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
 ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?logo=aseprite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
